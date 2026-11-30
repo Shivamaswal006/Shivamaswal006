@@ -18,8 +18,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.hackerrank.com/profile/shivamaswal007" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-shivamaswal007-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Profile">
-  </a>
+  <a href="https://www.hackerrank.com/profile/shivamaswal007" target="_blank"><img src="https://img.shields.io/badge/HackerRank-shivamaswal007-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Profile"></a>
   <img src="https://img.shields.io/badge/-Silver%20Badge-C0C0C0?style=for-the-badge&logo=c&logoColor=white" alt="C Language Silver Badge">
 </p>
